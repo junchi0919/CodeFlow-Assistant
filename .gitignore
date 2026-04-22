@@ -1,0 +1,14 @@
+# 1. 忽略 IDEA 自动生成的配置文件
+.idea/
+*.iml
+
+# 2. 忽略 Spring Boot (Maven) 编译生成的临时产物
+target/
+*.jar
+*.war
+
+# 3. 忽略 Mac 系统的隐藏缓存文件 (如果你或别人用 Mac 的话)
+.DS_Store
+
+# 4. 忽略 Java 编译后的字节码文件 (通常在 target 里，双重保险)
+*.class

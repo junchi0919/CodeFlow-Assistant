@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "CodeFlow 验证码助手",
+  "version": "2.0",
+  "description": "后台静默接收验证码，点击图标一键复制",
+  "permissions": [
+    "storage",
+    "notifications"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
